@@ -64,7 +64,7 @@ If 'N' is provided, the session is limited to reviewing only N tasks.
 
 Note: requires Taskwarrior 2.5.0 or later.
 For full details, see: 
-<https://taskwarrior.org/docs/review.html>
+<https://taskwarrior.org/docs/review>
 
 .SH USAGE
 Here is an example tasksh session.
