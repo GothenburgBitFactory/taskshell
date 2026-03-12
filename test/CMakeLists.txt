@@ -1,9 +1,7 @@
-cmake_minimum_required (VERSION 2.8)
+cmake_minimum_required (VERSION 3.10)
 
-# See this CMake issue before complaining about the following.
-# https://cmake.org/Bug/view.php?id=16062
 if(POLICY CMP0037)
-  cmake_policy(SET CMP0037 OLD)
+  cmake_policy(SET CMP0037 NEW)
 endif()
 
 include_directories (${CMAKE_SOURCE_DIR}
@@ -17,7 +15,7 @@ link_directories(${CMAKE_INSTALL_PREFIX}/lib)
 
 set (test_SRCS)
 
-add_custom_target (test ./run_all --verbose
+add_custom_target (tasksh-test ./run_all --verbose
                         DEPENDS ${test_SRCS}
                         WORKING_DIRECTORY ${CMAKE_BINARY_DIR}/test)
 
